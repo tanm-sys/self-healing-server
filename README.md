@@ -1,3 +1,9 @@
+![Self-Healing Server · Server monitoring and recovery](./docs/assets/readme-masthead.svg)
+
+A server-management project with documentation for setup, configuration, and recovery behavior.
+
+---
+
 ---
 
 ![Self-Healing Server](https://img.shields.io/badge/status-active-green) ![Python Version](https://img.shields.io/badge/python-3.7%2B-blue) ![License](https://img.shields.io/badge/license-MIT-blue) ![Build Status](https://img.shields.io/github/workflow/status/yourusername/self-healing-server/CI) ![Code Quality](https://img.shields.io/codecov/c/github/yourusername/self-healing-server)
